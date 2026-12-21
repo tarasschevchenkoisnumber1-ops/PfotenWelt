@@ -1,0 +1,421 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --green: #587a62;
+  --dark: #263d31;
+  --cream: #faf9f4;
+  --light: #e9efe7;
+  --orange: #e9a477;
+  --text: #58675c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+}
+
+header {
+  background: var(--cream);
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e8e8df;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 900;
+  color: var(--dark);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: var(--green);
+}
+
+nav {
+  display: flex;
+  gap: 17px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--text);
+  transition: .2s;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--green);
+}
+
+.menu-btn {
+  display: none;
+  border: none;
+  background: none;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+.container {
+  width: 88%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.hero {
+  min-height: 570px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+  padding: 55px 0;
+}
+
+.tag {
+  display: inline-block;
+  background: var(--light);
+  color: var(--green);
+  padding: 9px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+h1 {
+  font-size: clamp(38px, 5vw, 63px);
+  line-height: 1.12;
+  color: var(--dark);
+  font-weight: 900;
+  margin: 22px 0;
+}
+
+h1 span {
+  color: var(--green);
+}
+
+.hero p {
+  line-height: 1.9;
+  font-size: 16px;
+  max-width: 520px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--green);
+  color: white;
+  text-decoration: none;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-weight: 800;
+  margin-top: 25px;
+  transition: .2s;
+}
+
+.btn:hover {
+  background: var(--dark);
+  transform: translateY(-3px);
+}
+
+.hero-art {
+  background: var(--light);
+  border-radius: 48% 52% 43% 57%;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 170px;
+  position: relative;
+}
+
+.hero-art::before {
+  content: "🐾";
+  position: absolute;
+  top: 35px;
+  left: 40px;
+  font-size: 40px;
+}
+
+.hero-art::after {
+  content: "❤️";
+  position: absolute;
+  bottom: 40px;
+  right: 45px;
+  font-size: 40px;
+}
+
+.content {
+  padding: 65px 0 90px;
+}
+
+.section-title {
+  color: var(--dark);
+  font-size: 34px;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.section-desc {
+  margin-bottom: 35px;
+  line-height: 1.8;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 26px;
+  border-radius: 20px;
+  border: 1px solid #eeeee6;
+  transition: .25s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px #263d3110;
+}
+
+.card-icon {
+  width: 75px;
+  height: 75px;
+  background: var(--light);
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  font-size: 40px;
+  margin-bottom: 18px;
+}
+
+.card h3 {
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.card-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--green);
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.page-header {
+  background: var(--light);
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.page-header .emoji {
+  font-size: 65px;
+}
+
+.page-header h1 {
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.page-header p {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.info h2 {
+  color: var(--dark);
+  font-size: 29px;
+  margin-bottom: 15px;
+}
+
+.info p {
+  line-height: 1.9;
+  margin-bottom: 12px;
+}
+
+.illustration {
+  min-height: 280px;
+  background: var(--light);
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 120px;
+}
+
+.tips {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  margin: 30px 0;
+}
+
+.tips h3 {
+  color: var(--dark);
+  margin-bottom: 15px;
+}
+
+.tips li {
+  list-style: none;
+  padding: 11px 0;
+  border-bottom: 1px solid #eeeeea;
+  line-height: 1.7;
+}
+
+.tips li::before {
+  content: "✓ ";
+  color: var(--green);
+  font-weight: 900;
+}
+
+.warning {
+  background: #fff0e8;
+  color: #966c4f;
+  padding: 25px;
+  border-radius: 18px;
+  line-height: 1.8;
+  margin: 25px 0;
+}
+
+.breed-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.breed {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.breed-icon {
+  background: var(--light);
+  border-radius: 20px;
+  padding: 18px;
+  font-size: 70px;
+  margin-bottom: 15px;
+}
+
+.breed h3 {
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.breed p {
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+footer {
+  background: var(--dark);
+  padding: 45px 7%;
+  text-align: center;
+  color: white;
+}
+
+footer h2 {
+  font-size: 27px;
+}
+
+footer p {
+  color: #c5d0c6;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.back-home {
+  display: inline-block;
+  color: var(--green);
+  text-decoration: none;
+  font-weight: 900;
+  margin-top: 25px;
+}
+
+@media(max-width: 950px) {
+  header {
+    flex-wrap: wrap;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 20px;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .grid,
+  .breed-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .info {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width: 550px) {
+  .grid,
+  .breed-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-art {
+    min-height: 280px;
+    font-size: 130px;
+  }
+
+  .page-header h1 {
+    font-size: 36px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+}
